@@ -1,0 +1,4 @@
+Package    Version
+---------- -------
+pip        26.0.1
+setuptools 58.0.4
